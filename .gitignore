@@ -1,0 +1,19 @@
+# Local configuration
+.env
+.env.*
+!.env.example
+*.local
+
+# Development and test output
+node_modules/
+coverage/
+*.log
+*.tmp
+*.zip
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

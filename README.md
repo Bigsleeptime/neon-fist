@@ -1,4 +1,4 @@
-![霓虹突围 II · Neon Break II，持剑主角与战锤首领在天台对峙](docs/images/cover.jpg)
+![霓虹突围 II · Neon Break II，持剑主角与战锤首领在天台对峙](assets/images/cover.jpg)
 
 <div align="center">
 
@@ -20,7 +20,7 @@
 
 **想离线玩？** [下载压缩包](https://github.com/r414999895-source/neon-fist/archive/refs/heads/main.zip)，全部解压后双击文件夹里的 `index.html`。无需安装软件，也可以只把这个文件发给朋友。
 
-![月影花园战斗画面，主角使用双刃，翼弓手的箭雨即将落在红圈内](docs/images/battle.jpg)
+![月影花园战斗画面，主角使用双刃，翼弓手的箭雨即将落在红圈内](assets/images/battle.jpg)
 
 *第五关 · 月影花园。红圈是翼弓手的箭雨落点，看到预警就往圈外走。*
 
@@ -39,4 +39,16 @@
 
 - [八种武器与首领打法](docs/guide.md) · 查看耐久、弹药和各关补给。
 - [版本记录](CHANGELOG.md) · 查看第二版新增内容。
-- [游戏源码](index.html) · 画面、音效和战斗逻辑都在一个文件里，修改后刷新浏览器即可测试。
+- [提出玩法建议](https://github.com/r414999895-source/neon-fist/issues/new?template=feature_request.md) · 说说你希望下一关加入什么。
+
+## 开发与协作
+
+游戏源码在 [src](src/)，根目录的 [index.html](index.html) 是可独立运行的成品。开发使用 Node.js 22 或 24，无需安装依赖。
+
+```sh
+node scripts/build.mjs
+node scripts/build.mjs --check
+node --test
+```
+
+[目录说明](docs/development.md) · [贡献指南](CONTRIBUTING.md) · [行为准则](CODE_OF_CONDUCT.md) · [安全报告](SECURITY.md) · [MIT 许可证](LICENSE)
