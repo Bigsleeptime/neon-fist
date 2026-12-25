@@ -1,4 +1,4 @@
-![霓虹突围 II · Neon Break II，持剑主角与战锤首领在天台对峙](assets/images/cover.jpg)
+![小鹏出击 II · Neon Break II，持剑主角与战锤首领在天台对峙](assets/images/cover.jpg)
 
 <div align="center">
 
